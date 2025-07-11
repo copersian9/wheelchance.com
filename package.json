@@ -18,7 +18,7 @@
     "clsx": "^2.1.0",
     "react-hot-toast": "^2.4.1",
     "tailwind-merge": "^2.2.1",
-    "@supabase/supabase-js": "^2.39.7",
+    "@supabase/supabase-js": "^2.50.5",
     "pg": "^8.11.3",
     "pg-pool": "^3.6.1",
     "zustand": "^4.5.2",
